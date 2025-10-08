@@ -1,4 +1,4 @@
 package br.com.sviluppo.seguros.insurance;
 
-public record BuyInsuranceResponse() {
+public record BuyInsuranceResponse(Insurance insurance) {
 }

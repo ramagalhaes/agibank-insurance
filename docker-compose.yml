@@ -1,0 +1,12 @@
+services:
+  mongodb:
+    container_name: mongodb_insurance
+    image: mongo:latest
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+
+volumes:
+  mongodb_data:
+    driver: local

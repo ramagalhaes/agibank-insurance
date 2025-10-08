@@ -1,1 +1,14 @@
-spring.application.name=seguros
+spring:
+  application:
+    name: seguros
+  data:
+    mongodb:
+      host: localhost
+      port: 27017
+
+server:
+  port: 8081
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
